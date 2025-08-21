@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UM-Consultation-App-MAUI", "UM-Consultation-App-MAUI.csproj", "{F2023699-4C43-4815-BDB8-4BB5CE90D1AA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Consultation.Infrastructure", "..\..\UML final\MyDesktopProject - Copy (2)\Consultation.Infrastructure\Consultation.Infrastructure.csproj", "{6BD66224-851F-0249-A890-C41F1112C988}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Enum", "..\..\UML final\MyDesktopProject - Copy (2)\Enum\Enum.csproj", "{7BC0B7E4-EDCA-FC6C-25AF-E43D8E6676C7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Consultation.Domain", "..\..\UML final\MyDesktopProject - Copy (2)\Consultation.Domain\Consultation.Domain.csproj", "{198891CC-C9DF-3D30-49E0-664AE2382147}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Constultation.Services", "..\..\UML final\MobileConsAPP\Constultation.Services\Constultation.Services.csproj", "{10830482-DB5B-FBEA-73CF-5BF96FE574A2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Consultation.Repository", "..\..\UML final\MobileConsAPP\Consultation.Repository\Consultation.Repository.csproj", "{CCF55DA1-2E4D-31E1-4C4A-9A96EB012C83}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F2023699-4C43-4815-BDB8-4BB5CE90D1AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F2023699-4C43-4815-BDB8-4BB5CE90D1AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F2023699-4C43-4815-BDB8-4BB5CE90D1AA}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{F2023699-4C43-4815-BDB8-4BB5CE90D1AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F2023699-4C43-4815-BDB8-4BB5CE90D1AA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F2023699-4C43-4815-BDB8-4BB5CE90D1AA}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{6BD66224-851F-0249-A890-C41F1112C988}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6BD66224-851F-0249-A890-C41F1112C988}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6BD66224-851F-0249-A890-C41F1112C988}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6BD66224-851F-0249-A890-C41F1112C988}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7BC0B7E4-EDCA-FC6C-25AF-E43D8E6676C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7BC0B7E4-EDCA-FC6C-25AF-E43D8E6676C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7BC0B7E4-EDCA-FC6C-25AF-E43D8E6676C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7BC0B7E4-EDCA-FC6C-25AF-E43D8E6676C7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{198891CC-C9DF-3D30-49E0-664AE2382147}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{198891CC-C9DF-3D30-49E0-664AE2382147}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{198891CC-C9DF-3D30-49E0-664AE2382147}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{198891CC-C9DF-3D30-49E0-664AE2382147}.Release|Any CPU.Build.0 = Release|Any CPU
+		{10830482-DB5B-FBEA-73CF-5BF96FE574A2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{10830482-DB5B-FBEA-73CF-5BF96FE574A2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{10830482-DB5B-FBEA-73CF-5BF96FE574A2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{10830482-DB5B-FBEA-73CF-5BF96FE574A2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CCF55DA1-2E4D-31E1-4C4A-9A96EB012C83}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CCF55DA1-2E4D-31E1-4C4A-9A96EB012C83}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CCF55DA1-2E4D-31E1-4C4A-9A96EB012C83}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CCF55DA1-2E4D-31E1-4C4A-9A96EB012C83}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A87963F2-D4F2-46B3-9EC3-0FFCB2BB4693}
+	EndGlobalSection
+EndGlobal
